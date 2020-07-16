@@ -7,5 +7,5 @@ Welcome to the saturnlang wiki!
 * Install a native C compiler. This is platform dependent.
 * Install llc and compile it using a your native compiler.
 * Add llc to your path.
-* In the main folder, open the console and type `python saturn.py`.
+* In the main folder, open the console and type `python main.py`.
 * You should now have a bunch of .o files in your directory. Use your native compiler to link the files together.
