@@ -1,4 +1,4 @@
-Welcome to the saturnlang wiki!
+Welcome to the saturnlang wiki! There's documentation under development. You can read it [here](https://saturn-docs.readthedocs.io/).
 
 ## Getting started
 
